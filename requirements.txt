@@ -1,0 +1,7 @@
+aiohttp>=3.9
+pydantic>=2.6
+python-dateutil>=2.9
+rapidfuzz>=3.6
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+openpyxl>=3.1

@@ -1,0 +1,175 @@
+{
+  "research_papers": [
+    {
+      "url_hash": "a7468c68516526913141989e07fcccd64bf51644bd7287e30a432b7a17265e59",
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "title": "Attention Is All You Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "paper_url": "https://arxiv.org/abs/1706.03762",
+      "github_url": "https://github.com/tensorflow/tensor2tensor",
+      "github_stars": 17461,
+      "published_date": "2017-06-12T00:00:00Z",
+      "collected_at": "2026-08-17T12:23:24.276984+00:00"
+    },
+    {
+      "url_hash": "32f3c7d144f036a02e6a2380c738376f9566401e9539cd2971c91562719c9fce",
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": [
+        "Jacob Devlin",
+        "Ming-Wei Chang",
+        "Kenton Lee",
+        "Kristina Toutanova"
+      ],
+      "paper_url": "https://arxiv.org/abs/1810.04805",
+      "github_url": "https://github.com/google-research/bert",
+      "github_stars": 40050,
+      "published_date": "2018-10-11T00:00:00Z",
+      "collected_at": "2026-08-17T12:23:24.276984+00:00"
+    },
+    {
+      "url_hash": "e778b23064e784e2fcb9b184d505d06d270d7dfc9fcb0e9b22979d7dec68cb62",
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "paper_url": "https://arxiv.org/abs/1512.03385",
+      "github_url": "https://github.com/KaimingHe/deep-residual-networks",
+      "github_stars": 6752,
+      "published_date": "2015-12-10T00:00:00Z",
+      "collected_at": "2026-08-17T12:23:24.276984+00:00"
+    },
+    {
+      "url_hash": "8a4426b6e7b688fd5809bf477c672539cc0b33d6e3859e5dd9cc9ca1cf885b60",
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "authors": [
+        "Alec Radford",
+        "Jong Wook Kim",
+        "Tao Xu",
+        "Greg Brockman",
+        "Christine McLeavey",
+        "Ilya Sutskever"
+      ],
+      "paper_url": "https://arxiv.org/abs/2212.04356",
+      "github_url": "https://github.com/openai/whisper",
+      "github_stars": 107433,
+      "published_date": "2022-12-06T00:00:00Z",
+      "collected_at": "2026-08-17T12:23:24.276984+00:00"
+    },
+    {
+      "url_hash": "e89fbed6c256a8ff572c64f83c719027b8473be77acc4428cb3e652b3b7f5dbb",
+      "schemaVersion": "1.0",
+      "recordType": "RESEARCH_PAPER",
+      "title": "Segment Anything",
+      "authors": [
+        "Alexander Kirillov",
+        "Eric Mintun",
+        "Nikhila Ravi",
+        "Hanzi Mao",
+        "Chloe Rolland",
+        "Laura Gustafson",
+        "Tete Xiao",
+        "Spencer Whitehead",
+        "Alexander C. Berg",
+        "Wan-Yen Lo",
+        "Piotr Dollar",
+        "Ross Girshick"
+      ],
+      "paper_url": "https://arxiv.org/abs/2304.02643",
+      "github_url": "https://github.com/facebookresearch/segment-anything",
+      "github_stars": 54692,
+      "published_date": "2023-04-05T00:00:00Z",
+      "collected_at": "2026-08-17T12:23:24.276984+00:00"
+    }
+  ],
+  "entity_mapping_log": [
+    {
+      "raw_name": "Open AI",
+      "canonical_name": "OpenAI",
+      "confidence": 0.92
+    },
+    {
+      "raw_name": "OpenAI Inc.",
+      "canonical_name": "OpenAI",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "OpenAI, Inc.",
+      "canonical_name": "OpenAI",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "Anthropic, PBC",
+      "canonical_name": "Anthropic",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "anthropic",
+      "canonical_name": "Anthropic",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "Meta AI Inc",
+      "canonical_name": "Meta AI",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "Meta Platforms AI",
+      "canonical_name": "Meta AI",
+      "confidence": 0.85
+    },
+    {
+      "raw_name": "Googl DeepMind",
+      "canonical_name": "Google DeepMind",
+      "confidence": 0.97
+    },
+    {
+      "raw_name": "Hugging Face, Inc.",
+      "canonical_name": "Hugging Face",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "HuggingFace",
+      "canonical_name": "Hugging Face",
+      "confidence": 0.96
+    },
+    {
+      "raw_name": "Mistral AI SAS",
+      "canonical_name": "Mistral AI",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "NVIDIA Corporation",
+      "canonical_name": "NVIDIA",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "Nvidia Corp.",
+      "canonical_name": "NVIDIA",
+      "confidence": 1.0
+    },
+    {
+      "raw_name": "A Totally Unrelated Startup Co",
+      "canonical_name": "A Totally Unrelated Startup Co",
+      "confidence": 0.0
+    }
+  ]
+}
